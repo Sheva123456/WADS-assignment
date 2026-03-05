@@ -9,5 +9,4 @@ https://docs.google.com/document/d/1DDaWUxJe0vk8Mnlsu-iGgjPgULKR7dN7XQBGcqzrYo8/
 | title | string | Assignment title |
 | description | string | Assignment description |
 | status | string | Create / On Process / Submitted |
-| assignmentDate | date | Auto generated |
 | dueDate | date | Assignment deadline |
